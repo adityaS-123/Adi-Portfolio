@@ -57,9 +57,10 @@ export default function Hero() {
         >
           A passionate{" "}
           <span className="text-[var(--foreground)] font-medium">
-            Full-Stack Developer
+            Full-Stack Developer &amp; Cloud Engineer
           </span>{" "}
-          who loves crafting elegant digital experiences with modern technologies.
+          building scalable web applications, cloud-native architectures, and
+          blockchain solutions.
         </motion.p>
 
         <motion.div
@@ -89,9 +90,9 @@ export default function Hero() {
           className="mt-12 flex items-center justify-center gap-5"
         >
           {[
-            { icon: Github, href: "https://github.com", label: "GitHub" },
-            { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-            { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+            { icon: Github, href: "https://github.com/adityaS-123", label: "GitHub" },
+            { icon: Linkedin, href: "https://linkedin.com/in/aditya-sharma1004", label: "LinkedIn" },
+            { icon: Mail, href: "mailto:aditya.shrma.1004@gmail.com", label: "Email" },
           ].map(({ icon: Icon, href, label }) => (
             <a
               key={label}

@@ -5,43 +5,43 @@ import { useRef } from "react";
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Languages",
     skills: [
-      { name: "React", level: 95 },
-      { name: "Next.js", level: 90 },
-      { name: "TypeScript", level: 90 },
-      { name: "Tailwind CSS", level: 92 },
+      { name: "JavaScript", level: 92 },
+      { name: "Python", level: 85 },
+      { name: "C++", level: 82 },
+      { name: "Java", level: 80 },
+      { name: "SQL", level: 85 },
+    ],
+  },
+  {
+    title: "Frameworks & Libraries",
+    skills: [
+      { name: "React.js", level: 92 },
+      { name: "Next.js", level: 88 },
+      { name: "Node.js", level: 90 },
+      { name: "Express.js", level: 88 },
       { name: "HTML / CSS", level: 95 },
     ],
   },
   {
-    title: "Backend",
+    title: "Cloud & DevOps",
     skills: [
-      { name: "Node.js", level: 88 },
-      { name: "Python", level: 85 },
-      { name: "Express.js", level: 87 },
-      { name: "FastAPI", level: 80 },
-      { name: "REST & GraphQL", level: 85 },
+      { name: "AWS (EC2, Lambda, S3, RDS)", level: 90 },
+      { name: "Azure", level: 75 },
+      { name: "GCP", level: 72 },
+      { name: "Render / SupaBase", level: 78 },
+      { name: "Clerk Auth", level: 75 },
     ],
   },
   {
-    title: "Database & Cloud",
+    title: "Databases & Other",
     skills: [
-      { name: "PostgreSQL", level: 85 },
-      { name: "MongoDB", level: 82 },
-      { name: "AWS", level: 78 },
-      { name: "Docker", level: 80 },
-      { name: "Redis", level: 75 },
-    ],
-  },
-  {
-    title: "Tools & Others",
-    skills: [
+      { name: "MongoDB / DynamoDB", level: 88 },
+      { name: "SQL / RDS", level: 85 },
+      { name: "Blockchain / MOVE", level: 78 },
+      { name: "Data Structures & Algo", level: 88 },
       { name: "Git / GitHub", level: 92 },
-      { name: "CI/CD", level: 80 },
-      { name: "Linux", level: 78 },
-      { name: "Figma", level: 70 },
-      { name: "Testing", level: 82 },
     ],
   },
 ];

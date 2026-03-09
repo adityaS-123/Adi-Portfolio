@@ -17,15 +17,15 @@ export default function Footer() {
           {/* Social links */}
           <div className="flex items-center gap-4">
             {[
-              { icon: Github, href: "https://github.com", label: "GitHub" },
+              { icon: Github, href: "https://github.com/adityaS-123", label: "GitHub" },
               {
                 icon: Linkedin,
-                href: "https://linkedin.com",
+                href: "https://linkedin.com/in/aditya-sharma1004",
                 label: "LinkedIn",
               },
               {
                 icon: Mail,
-                href: "mailto:hello@example.com",
+                href: "mailto:aditya.shrma.1004@gmail.com",
                 label: "Email",
               },
             ].map(({ icon: Icon, href, label }) => (

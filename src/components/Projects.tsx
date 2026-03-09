@@ -6,72 +6,76 @@ import { ExternalLink, Github, Folder } from "lucide-react";
 
 const featuredProjects = [
   {
-    title: "E-Commerce Platform",
+    title: "Voice-First AI Shopping Assistant",
     description:
-      "A full-featured e-commerce platform with real-time inventory management, Stripe payment integration, and an admin dashboard. Built for scale with server-side rendering and optimistic UI updates.",
-    tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Stripe"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "Built a Google Gemini-powered AI agent enabling hyper-personalized, voice-first shopping experiences. Integrated a voice interface via Web Speech API with a Next.js frontend. Deployed a headless backend on AWS achieving 99.9% uptime. Leveraged DynamoDB for conversation context memory and implemented proactive notifications via WhatsApp and email, improving re-engagement by 25%.",
+    tech: ["Next.js", "Node.js", "AWS", "DynamoDB", "Gemini API"],
+    github: "https://github.com/adityaS-123",
+    live: "#",
     image: "/project-1.png",
   },
   {
-    title: "AI Chat Application",
+    title: "AWS Lex Hotel Booking Chatbot",
     description:
-      "Real-time AI-powered chat application with streaming responses, conversation history, and multi-model support. Features a sleek interface with markdown rendering and code highlighting.",
-    tech: ["React", "Node.js", "OpenAI API", "Socket.io", "Redis"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "Designed a hotel booking chatbot using AWS Lex and Lambda, handling over 100+ queries/day in testing. Reduced booking process time by 40%, increasing user task completion rate to 90%. Implemented real-time monitoring with AWS CloudWatch, reducing error rates by 30%.",
+    tech: ["AWS Lex", "Lambda", "CloudWatch", "React.js"],
+    github: "https://github.com/adityaS-123",
+    live: "#",
     image: "/project-2.png",
   },
   {
-    title: "DevOps Dashboard",
+    title: "Decentralized Voting System",
     description:
-      "A comprehensive monitoring dashboard for microservices architecture. Visualizes real-time metrics, logs, and deployment status with interactive charts and alerting capabilities.",
-    tech: ["Next.js", "Python", "Docker", "Grafana", "AWS"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "Built a decentralized voting system processing 500+ test votes with zero duplication across multiple events. Increased polling transparency by 100% through immutable blockchain records. Improved vote counting speed by 70% compared to traditional digital polling systems.",
+    tech: ["React.js", "MOVE", "AWS EC2", "AWS S3", "Lambda"],
+    github: "https://github.com/adityaS-123",
+    live: "#",
     image: "/project-3.png",
   },
 ];
 
-const otherProjects = [
+const otherProjects: Array<{
+  title: string;
+  description: string;
+  tech: string[];
+  github: string;
+  live?: string;
+}> = [
   {
-    title: "CLI Task Manager",
-    description: "A powerful command-line task management tool with priority sorting, due dates, and project grouping.",
-    tech: ["Rust", "SQLite"],
-    github: "https://github.com",
+    title: "NFT Collection on APTOS",
+    description: "Cloud-based special NFT collection/drop on the APTOS chain. Won 1st place at IBF DAppathon hackathon.",
+    tech: ["Blockchain", "APTOS", "Cloud"],
+    github: "https://github.com/adityaS-123",
   },
   {
-    title: "Weather Forecast App",
-    description: "Beautiful weather app with 7-day forecasts, hourly breakdowns, and location-based alerts.",
-    tech: ["React Native", "OpenWeather API"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "Crime Reporting DApp",
+    description: "Blockchain-based decentralized crime reporting DApp. Finalist among 1600 teams at Rajasthan Police Hackathon 1.0.",
+    tech: ["Blockchain", "React.js", "Solidity"],
+    github: "https://github.com/adityaS-123",
   },
   {
-    title: "Markdown Blog Engine",
-    description: "A static blog engine that converts markdown to beautifully styled pages with SEO optimization.",
-    tech: ["Next.js", "MDX", "Tailwind"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "Mess Coupon Automation System",
+    description: "Digital mess coupon system cutting manual effort by 80%. QR-based coupon scanning for 500+ employees with centralized admin controls.",
+    tech: ["Cloud", "QR Systems", "Node.js"],
+    github: "https://github.com/adityaS-123",
   },
   {
-    title: "Portfolio Analytics",
-    description: "Privacy-focused analytics dashboard for personal websites with real-time visitor tracking.",
-    tech: ["SvelteKit", "PostgreSQL"],
-    github: "https://github.com",
+    title: "Cross-Server Backup Validator",
+    description: "Automated shell script for cross-server backup validation across 10+ production servers via secure IP-based logins.",
+    tech: ["Shell Scripting", "Linux", "AWS"],
+    github: "https://github.com/adityaS-123",
   },
   {
-    title: "API Rate Limiter",
-    description: "A distributed rate limiter package for Node.js applications using sliding window algorithm.",
-    tech: ["TypeScript", "Redis"],
-    github: "https://github.com",
+    title: "Cloud Network Optimizer",
+    description: "Redesigned cloud network architectures for internal projects, achieving up to 40% faster packet delivery.",
+    tech: ["AWS", "Networking", "DevOps"],
+    github: "https://github.com/adityaS-123",
   },
   {
-    title: "Image Optimizer",
-    description: "Automated image optimization pipeline that reduces file sizes by up to 80% without quality loss.",
-    tech: ["Python", "Sharp", "AWS Lambda"],
-    github: "https://github.com",
+    title: "Production Web Apps on EC2",
+    description: "Deployed and optimized 3 production-grade web applications on AWS EC2, improving deployment speed by 30%.",
+    tech: ["AWS EC2", "RDS", "MongoDB"],
+    github: "https://github.com/adityaS-123",
   },
 ];
 

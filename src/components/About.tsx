@@ -35,33 +35,40 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-[var(--muted)] leading-relaxed text-lg">
-              I&apos;m a software engineer with a deep passion for building
-              products that make a difference. I specialize in creating{" "}
+              I&apos;m a BTech Computer Science student at{" "}
               <span className="text-[var(--foreground)]">
-                full-stack web applications
+                Bennett University
               </span>{" "}
-              using modern frameworks and cloud-native architectures.
+              (CGPA: 8.8/10) with hands-on experience in{" "}
+              <span className="text-[var(--foreground)]">
+                full-stack development, cloud computing, and blockchain
+              </span>
+              . I love turning complex problems into elegant, scalable solutions.
             </p>
             <p className="text-[var(--muted)] leading-relaxed text-lg">
-              With a strong foundation in computer science and years of hands-on
-              experience, I bring ideas to life through clean code, thoughtful
-              design, and scalable systems. I&apos;m driven by curiosity and a
-              desire to continuously learn and grow.
+              I&apos;ve interned at AMNEX Infotechnologies and worked as an AWS
+              Freelance Hire at CloudStake, where I deployed production-grade
+              applications and optimized cloud architectures. I&apos;m also an{" "}
+              <span className="text-[var(--foreground)]">
+                AWS Certified Cloud Practitioner
+              </span>
+              .
             </p>
             <p className="text-[var(--muted)] leading-relaxed text-lg">
-              When I&apos;m not coding, you&apos;ll find me exploring new
-              technologies, contributing to open-source projects, or enjoying a
-              good cup of coffee while brainstorming the next big idea.
+              Outside of work, I compete in hackathons — winning 1st place at IBF
+              DAppathon and reaching the finals among 1600 teams at Rajasthan
+              Police Hackathon. I&apos;m passionate about AI, blockchain, and
+              building developer tools.
             </p>
 
             <div className="grid grid-cols-2 gap-4 pt-4">
               {[
-                "JavaScript / TypeScript",
-                "React / Next.js",
+                "JavaScript / C++",
+                "React.js / Next.js",
                 "Node.js / Express",
-                "Python / FastAPI",
-                "PostgreSQL / MongoDB",
-                "AWS / GCP / Docker",
+                "Python / Java",
+                "MongoDB / SQL",
+                "AWS / Azure / GCP",
               ].map((tech) => (
                 <div
                   key={tech}
@@ -84,18 +91,18 @@ export default function About() {
             {[
               {
                 icon: Code2,
-                number: "50+",
-                label: "Projects Completed",
+                number: "5+",
+                label: "Major Projects",
               },
               {
                 icon: Coffee,
-                number: "3+",
-                label: "Years Experience",
+                number: "8.8",
+                label: "CGPA at Bennett Univ.",
               },
               {
                 icon: Rocket,
-                number: "20+",
-                label: "Technologies Mastered",
+                number: "2",
+                label: "AWS Certifications",
               },
             ].map(({ icon: Icon, number, label }) => (
               <div

@@ -17,7 +17,7 @@ export default function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Handle form submission
-    const mailtoLink = `mailto:hello@example.com?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:aditya.shrma.1004@gmail.com?subject=${encodeURIComponent(
       formData.subject
     )}&body=${encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
@@ -42,7 +42,7 @@ export default function Contact() {
             <div className="flex-1 h-px bg-[var(--border)]" />
           </div>
           <p className="text-[var(--accent-light)] text-sm font-mono mb-12">
-            05. &mdash; Contact Me
+            06. &mdash; Contact Me
           </p>
         </motion.div>
 
@@ -64,8 +64,8 @@ export default function Contact() {
                 {
                   icon: Mail,
                   label: "Email",
-                  value: "hello@example.com",
-                  href: "mailto:hello@example.com",
+                  value: "aditya.shrma.1004@gmail.com",
+                  href: "mailto:aditya.shrma.1004@gmail.com",
                 },
                 {
                   icon: MapPin,
@@ -76,8 +76,8 @@ export default function Contact() {
                 {
                   icon: Phone,
                   label: "Phone",
-                  value: "+91 XXXXX XXXXX",
-                  href: "tel:+91XXXXXXXXXX",
+                  value: "+91 97843 23864",
+                  href: "tel:+919784323864",
                 },
               ].map(({ icon: Icon, label, value, href }) => (
                 <a
