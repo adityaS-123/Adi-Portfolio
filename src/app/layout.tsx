@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Aditya Sharma | Portfolio",
-  description: "Personal portfolio of Aditya Sharma — Full-Stack Developer & Software Engineer",
+  description: "Personal portfolio of Aditya Sharma — Associate Cloud Engineer & Full-Stack Developer",
 };
 
 export default function RootLayout({

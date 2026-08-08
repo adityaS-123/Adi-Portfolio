@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Send, Mail, MapPin, Phone } from "lucide-react";
+import { Send, Mail, MapPin, Phone, Globe } from "lucide-react";
 
 export default function Contact() {
   const ref = useRef(null);
@@ -22,7 +22,7 @@ export default function Contact() {
     )}&body=${encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
     )}`;
-    window.open(mailtoLink);
+    window.location.href = mailtoLink;
   };
 
   return (
@@ -68,21 +68,29 @@ export default function Contact() {
                   href: "mailto:aditya.shrma.1004@gmail.com",
                 },
                 {
-                  icon: MapPin,
-                  label: "Location",
-                  value: "India",
-                  href: "#",
-                },
-                {
                   icon: Phone,
                   label: "Phone",
                   value: "+91 97843 23864",
                   href: "tel:+919784323864",
                 },
+                {
+                  icon: Globe,
+                  label: "Website",
+                  value: "adityasharma.online",
+                  href: "https://adityasharma.online",
+                },
+                {
+                  icon: MapPin,
+                  label: "Location",
+                  value: "India",
+                  href: "#",
+                },
               ].map(({ icon: Icon, label, value, href }) => (
                 <a
                   key={label}
                   href={href}
+                  target={href.startsWith("http") ? "_blank" : undefined}
+                  rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
                   className="flex items-center gap-4 group"
                 >
                   <div className="p-3 rounded-xl bg-[var(--card)] border border-[var(--border)] text-[var(--accent-light)] group-hover:border-[var(--accent)]/30 transition-colors">

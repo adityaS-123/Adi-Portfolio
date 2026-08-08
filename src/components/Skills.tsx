@@ -5,43 +5,58 @@ import { useRef } from "react";
 
 const skillCategories = [
   {
-    title: "Languages",
+    title: "Cloud Platforms",
     skills: [
-      { name: "JavaScript", level: 92 },
-      { name: "Python", level: 85 },
-      { name: "C++", level: 82 },
-      { name: "Java", level: 80 },
-      { name: "SQL", level: 85 },
+      { name: "GCP (GKE, Cloud SQL, Cloud Monitoring)", level: 88 },
+      { name: "Azure (AKS, NSG, Azure Files, CSI Drivers)", level: 85 },
+      { name: "AWS (EC2, RDS, Lambda, S3, DynamoDB)", level: 90 },
+      { name: "AWS CloudWatch", level: 85 },
     ],
   },
   {
-    title: "Frameworks & Libraries",
+    title: "DevOps & CI/CD",
     skills: [
-      { name: "React.js", level: 92 },
-      { name: "Next.js", level: 88 },
-      { name: "Node.js", level: 90 },
-      { name: "Express.js", level: 88 },
-      { name: "HTML / CSS", level: 95 },
+      { name: "Docker", level: 88 },
+      { name: "Kubernetes (AKS / GKE)", level: 85 },
+      { name: "GitLab CI / Jenkins", level: 85 },
+      { name: "Ansible", level: 80 },
+      { name: "Cron-based Automation", level: 88 },
     ],
   },
   {
-    title: "Cloud & DevOps",
+    title: "Monitoring & Observability",
     skills: [
-      { name: "AWS (EC2, Lambda, S3, RDS)", level: 90 },
-      { name: "Azure", level: 75 },
-      { name: "GCP", level: 72 },
-      { name: "Render / SupaBase", level: 78 },
-      { name: "Clerk Auth", level: 75 },
+      { name: "Grafana", level: 88 },
+      { name: "Prometheus", level: 85 },
+      { name: "GCP Cloud Monitoring", level: 85 },
+      { name: "AWS CloudWatch", level: 85 },
     ],
   },
   {
-    title: "Databases & Other",
+    title: "Linux & Networking",
     skills: [
-      { name: "MongoDB / DynamoDB", level: 88 },
-      { name: "SQL / RDS", level: 85 },
-      { name: "Blockchain / MOVE", level: 78 },
-      { name: "Data Structures & Algo", level: 88 },
-      { name: "Git / GitHub", level: 92 },
+      { name: "SFTP / SSH Hardening, chroot", level: 88 },
+      { name: "VPC Design", level: 85 },
+      { name: "NSG / Firewall Rules", level: 85 },
+      { name: "Service Account Scoping", level: 82 },
+    ],
+  },
+  {
+    title: "Databases",
+    skills: [
+      { name: "PostgreSQL / PostGIS", level: 85 },
+      { name: "MongoDB", level: 88 },
+      { name: "DynamoDB", level: 85 },
+    ],
+  },
+  {
+    title: "Languages & Frameworks",
+    skills: [
+      { name: "Python / Bash", level: 90 },
+      { name: "JavaScript / SQL", level: 88 },
+      { name: "C++ / Java", level: 82 },
+      { name: "FastAPI", level: 85 },
+      { name: "React.js / Node.js / Express", level: 90 },
     ],
   },
 ];
@@ -72,7 +87,7 @@ export default function Skills() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {skillCategories.map((category, catIdx) => (
             <motion.div
               key={category.title}

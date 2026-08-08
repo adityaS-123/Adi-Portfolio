@@ -35,20 +35,27 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-[var(--muted)] leading-relaxed text-lg">
-              I&apos;m a BTech Computer Science student at{" "}
+              I&apos;m an{" "}
+              <span className="text-[var(--foreground)]">
+                Associate Cloud Engineer at AMNEX Infotechnologies
+              </span>{" "}
+              and a BTech Computer Science graduate of{" "}
               <span className="text-[var(--foreground)]">
                 Bennett University
               </span>{" "}
-              (CGPA: 8.8/10) with hands-on experience in{" "}
+              (CGPA: 8.8/10), with hands-on experience across{" "}
               <span className="text-[var(--foreground)]">
-                full-stack development, cloud computing, and blockchain
+                cloud infrastructure, Kubernetes, DevOps, and full-stack development
               </span>
               . I love turning complex problems into elegant, scalable solutions.
             </p>
             <p className="text-[var(--muted)] leading-relaxed text-lg">
-              I&apos;ve interned at AMNEX Infotechnologies and worked as an AWS
-              Freelance Hire at CloudStake, where I deployed production-grade
-              applications and optimized cloud architectures. I&apos;m also an{" "}
+              I administer production Linux, GCP, and Azure infrastructure,
+              run Grafana/Prometheus observability stacks, and maintain
+              GitLab CI, Jenkins, and Ansible pipelines. I previously interned
+              at AMNEX and worked as an AWS Freelance Hire at CloudStake,
+              where I deployed production-grade applications and optimized
+              cloud architectures. I&apos;m also an{" "}
               <span className="text-[var(--foreground)]">
                 AWS Certified Cloud Practitioner
               </span>
@@ -57,18 +64,18 @@ export default function About() {
             <p className="text-[var(--muted)] leading-relaxed text-lg">
               Outside of work, I compete in hackathons — winning 1st place at IBF
               DAppathon and reaching the finals among 1600 teams at Rajasthan
-              Police Hackathon. I&apos;m passionate about AI, blockchain, and
-              building developer tools.
+              Police Hackathon. I&apos;m passionate about cloud infrastructure,
+              observability, and building developer tools.
             </p>
 
             <div className="grid grid-cols-2 gap-4 pt-4">
               {[
-                "JavaScript / C++",
-                "React.js / Next.js",
-                "Node.js / Express",
-                "Python / Java",
-                "MongoDB / SQL",
-                "AWS / Azure / GCP",
+                "GCP / Azure / AWS",
+                "Kubernetes / Docker",
+                "Grafana / Prometheus",
+                "GitLab CI / Jenkins / Ansible",
+                "Python / Bash / SQL",
+                "React.js / Node.js / FastAPI",
               ].map((tech) => (
                 <div
                   key={tech}

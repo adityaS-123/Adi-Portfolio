@@ -57,10 +57,10 @@ export default function Hero() {
         >
           A passionate{" "}
           <span className="text-[var(--foreground)] font-medium">
-            Full-Stack Developer &amp; Cloud Engineer
+            Associate Cloud Engineer &amp; Full-Stack Developer
           </span>{" "}
-          building scalable web applications, cloud-native architectures, and
-          blockchain solutions.
+          building resilient cloud infrastructure on GCP &amp; Azure, and
+          scalable full-stack web applications.
         </motion.p>
 
         <motion.div
@@ -80,6 +80,13 @@ export default function Hero() {
             className="px-8 py-3 rounded-full border border-[var(--border)] hover:border-[var(--muted)] text-[var(--foreground)] font-medium transition-all duration-200 hover:bg-[var(--card)]"
           >
             Get In Touch
+          </a>
+          <a
+            href="/Aditya_Sharma_Resume.pdf"
+            download
+            className="px-8 py-3 rounded-full border border-[var(--border)] hover:border-[var(--muted)] text-[var(--foreground)] font-medium transition-all duration-200 hover:bg-[var(--card)]"
+          >
+            Download Resume
           </a>
         </motion.div>
 

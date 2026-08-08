@@ -6,10 +6,10 @@ import { ExternalLink, Github, Folder } from "lucide-react";
 
 const featuredProjects = [
   {
-    title: "Voice-First AI Shopping Assistant",
+    title: "Project Spark",
     description:
-      "Built a Google Gemini-powered AI agent enabling hyper-personalized, voice-first shopping experiences. Integrated a voice interface via Web Speech API with a Next.js frontend. Deployed a headless backend on AWS achieving 99.9% uptime. Leveraged DynamoDB for conversation context memory and implemented proactive notifications via WhatsApp and email, improving re-engagement by 25%.",
-    tech: ["Next.js", "Node.js", "AWS", "DynamoDB", "Gemini API"],
+      "Built a Google Gemini-powered AI agent enabling hyper-personalized, voice-first shopping experiences. Integrated a voice interface via Web Speech API with a Next.js frontend. Deployed a headless Node.js/Express backend on AWS with DynamoDB for conversation context memory, achieving 99.9% uptime under load tests. Implemented proactive notifications via WhatsApp and email, improving re-engagement by 25%.",
+    tech: ["Next.js", "Node.js / Express", "AWS", "DynamoDB", "Gemini API"],
     github: "https://github.com/adityaS-123",
     live: "#",
     image: "/project-1.png",

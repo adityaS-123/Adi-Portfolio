@@ -2,53 +2,45 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Briefcase, Calendar } from "lucide-react";
+import { Calendar } from "lucide-react";
 
 const experiences = [
+  {
+    role: "Associate Cloud Engineer",
+    company: "AMNEX Infotechnologies Pvt. Ltd.",
+    companyUrl: "https://amnex.com",
+    duration: "Feb 2026 — Present",
+    description: [
+      "Administered Linux VM infrastructure on GCP and Azure across 4 production environments, maintaining 24x7 hosting reliability; managed SFTP/SSH hardening with chroot isolation and key-based auth.",
+      "Deployed and maintained a Docker-based Grafana + Prometheus observability stack with persistent volumes and SMTP alerting, integrated with GCP Cloud Monitoring; authored Python/Shell scripts automating SLA-tracked uptime reporting across GKE, VMs, and Cloud SQL.",
+      "Troubleshot Kubernetes and cloud infrastructure failures on AKS in production — Azure Files CIFS mount errors, NSG misconfigurations, CSI driver failures, PVC degradation — via kubectl debug, dmesg, and storage account audits, restoring availability with zero data loss.",
+      "Maintained GitLab CE and Jenkins CI/CD pipelines covering backup verification, mail delivery tracing, and cron-based automation; standardized Ansible inventories across multi-VM environments.",
+      "Implemented VPC traffic segmentation, service account scoping, and NSG/firewall rule authoring aligned with GCP and Azure security best practices.",
+      "Built a full-stack real-time fleet monitoring platform (FastAPI, PostgreSQL/PostGIS, Docker, React/MapLibre GL) delivering live telemetry for field-deployed devices.",
+    ],
+    tech: ["GCP", "Azure", "Kubernetes", "Grafana", "Prometheus", "GitLab CI", "Jenkins", "Ansible"],
+  },
   {
     role: "Cloud Computing Intern",
     company: "AMNEX Infotechnologies Pvt. Ltd.",
     companyUrl: "https://amnex.com",
-    duration: "On-site",
+    duration: "Jul 2025 — Nov 2025",
     description: [
-      "Engineered and deployed a digital mess coupon automation system, cutting manual effort by 80% and streamlining meal access for 500+ employees via QR-based coupon scanning.",
       "Redesigned and optimized cloud network architectures for internal projects, achieving up to 40% faster packet delivery and improving system responsiveness under load.",
-      "Developed an automated shell script for cross-server backup validation, verifying file presence, size, and timestamps across 10+ production servers via secure IP-based logins.",
+      "Built an automated shell script for cross-server backup validation across 10+ production servers via secure IP-based logins, and a QR-based automation system cutting manual effort by 80% for 500+ users.",
     ],
-    tech: ["Cloud Computing", "Shell Scripting", "QR Systems", "Networking"],
+    tech: ["Cloud Networking", "Bash", "Automation"],
   },
   {
     role: "AWS Freelance Hire",
     company: "CloudStake",
     companyUrl: "https://cloudstake.com",
-    duration: "Remote",
+    duration: "Dec 2024 — Jan 2025",
     description: [
       "Deployed and optimized 3 production-grade web applications on AWS EC2, improving deployment speed by 30% through automation and custom scripts.",
       "Managed backend storage using AWS RDS and MongoDB, ensuring 99.9% uptime and handling datasets of over 500K+ records with high query efficiency.",
     ],
-    tech: ["AWS EC2", "RDS", "MongoDB", "Automation", "DevOps"],
-  },
-  {
-    role: "Hackathon Winner — IBF DAppathon",
-    company: "IBF DAppathon",
-    companyUrl: "#",
-    duration: "1st Place",
-    description: [
-      "Won 1st place for building a cloud-based special NFT collection/drop on the APTOS chain.",
-      "Competed against multiple teams and delivered a fully functional blockchain project.",
-    ],
-    tech: ["Blockchain", "APTOS", "NFT", "Cloud"],
-  },
-  {
-    role: "Hackathon Finalist — Rajasthan Police Hackathon 1.0",
-    company: "Rajasthan Police",
-    companyUrl: "#",
-    duration: "Finalist / 1600 Teams",
-    description: [
-      "Built a blockchain-based decentralized crime reporting DApp.",
-      "Reached the finals among 1600 competing teams with an innovative approach to transparent crime reporting.",
-    ],
-    tech: ["Blockchain", "React.js", "Solidity", "DApp"],
+    tech: ["AWS EC2", "AWS RDS", "MongoDB"],
   },
 ];
 

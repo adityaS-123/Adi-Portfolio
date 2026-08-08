@@ -47,16 +47,21 @@ export default function Education() {
             </div>
 
             <div className="space-y-4">
-              <div>
-                <h4 className="text-lg font-semibold">
-                  BTech in Computer Science
-                </h4>
-                <p className="text-[var(--accent-light)] text-sm">
-                  Bennett University
-                </p>
-                <p className="text-[var(--muted)] text-sm mt-1">
-                  CGPA: 8.8 / 10
-                </p>
+              <div className="flex items-start justify-between gap-2">
+                <div>
+                  <h4 className="text-lg font-semibold">
+                    BTech in Computer Science
+                  </h4>
+                  <p className="text-[var(--accent-light)] text-sm">
+                    Bennett University
+                  </p>
+                  <p className="text-[var(--muted)] text-sm mt-1">
+                    CGPA: 8.8 / 10
+                  </p>
+                </div>
+                <span className="text-xs text-[var(--muted)] shrink-0">
+                  Sept 2022 — Jul 2026
+                </span>
               </div>
               <div className="border-t border-[var(--border)] pt-4">
                 <div className="flex items-center gap-2 mb-3 text-sm text-[var(--muted)]">
@@ -68,10 +73,8 @@ export default function Education() {
                 <div className="flex flex-wrap gap-2">
                   {[
                     "Computer Architecture",
-                    "Learning Algorithms",
                     "Computational Theory",
                     "Cloud Computing",
-                    "Data Structures & Algorithms",
                   ].map((course) => (
                     <span
                       key={course}
